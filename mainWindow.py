@@ -22,6 +22,8 @@ from pointcloud_visualizer import PointCloudVisualizer
 
 # 指针变量[0]的作用是：把 “内存地址”（指针）转换成 “地址指向的结构体实例”， 指针.contents = 和 指针[0] 等价
 
+# 20260702第二次测试
+
 
 def create_colormap(self, z_values):
     """创建颜色映射：纯红→纯紫，范围归一化到当前可见 z[min,max]"""
